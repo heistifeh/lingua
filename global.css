@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  /* ===== Typography ===== */
+  /* BEM: .type--variant */
+
+  .type--h1 {
+    @apply font-poppins-bold text-h1 text-primary;
+  }
+
+  .type--h2 {
+    @apply font-poppins-semibold text-h2 text-primary;
+  }
+
+  .type--h3 {
+    @apply font-poppins-semibold text-h3 text-primary;
+  }
+
+  .type--h4 {
+    @apply font-poppins-medium text-h4 text-primary;
+  }
+
+  .type--body-lg {
+    @apply font-poppins-regular text-body-lg text-primary;
+  }
+
+  .type--body-md {
+    @apply font-poppins-regular text-body-md text-primary;
+  }
+
+  .type--body-sm {
+    @apply font-poppins-regular text-body-sm text-secondary;
+  }
+
+  .type--caption {
+    @apply font-poppins-regular text-caption text-secondary;
+  }
+
+  /* ===== Cards ===== */
+  /* BEM: .card--variant */
+
+  .card {
+    @apply bg-background rounded-2xl p-4;
+  }
+
+  .card--surface {
+    @apply bg-surface rounded-2xl p-4;
+  }
+
+  /* ===== Buttons ===== */
+  /* BEM: .btn--variant, .btn--variant__element */
+
+  .btn--primary {
+    @apply bg-lingua-purple rounded-2xl px-6 py-4 items-center justify-center;
+  }
+
+  .btn--primary__label {
+    @apply font-poppins-semibold text-h4 text-white;
+  }
+
+  .btn--secondary {
+    @apply bg-surface border border-border rounded-2xl px-6 py-4 items-center justify-center;
+  }
+
+  .btn--secondary__label {
+    @apply font-poppins-semibold text-h4 text-primary;
+  }
+
+  /* ===== Badges ===== */
+  /* BEM: .badge--variant */
+
+  .badge--success {
+    @apply bg-success/10 rounded-full px-3 py-1;
+  }
+
+  .badge--warning {
+    @apply bg-warning/10 rounded-full px-3 py-1;
+  }
+
+  .badge--error {
+    @apply bg-error/10 rounded-full px-3 py-1;
+  }
+
+  .badge--info {
+    @apply bg-info/10 rounded-full px-3 py-1;
+  }
+}
